@@ -119,7 +119,7 @@ function Protocols() {
 
   if (loading) {
     return (
-      <div className="flex min-h-[400px] items-center justify-center text-muted-foreground">
+      <div className="flex min-h-100 items-center justify-center text-muted-foreground">
         Loading protocol statistics...
       </div>
     );
@@ -127,7 +127,7 @@ function Protocols() {
 
   if (error) {
     return (
-      <div className="flex min-h-[400px] flex-col items-center justify-center gap-4 text-muted-foreground">
+      <div className="flex min-h-100 flex-col items-center justify-center gap-4 text-muted-foreground">
         <AlertCircle size={32} className="text-destructive" />
         <p>{error}</p>
         <button

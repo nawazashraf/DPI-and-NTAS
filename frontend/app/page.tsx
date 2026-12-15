@@ -211,7 +211,7 @@ export default function Dashboard() {
             </p>
           </div>
 
-          <div className="h-[280px]">
+          <div className="h-70">
             <ResponsiveContainer width="100%" height="100%">
               <PieChart>
                 <Pie
@@ -263,7 +263,7 @@ export default function Dashboard() {
             </p>
           </div>
 
-          <div className="h-[300px]">
+          <div className="h-75">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={applicationData}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#27272a" />
@@ -301,7 +301,7 @@ export default function Dashboard() {
           </div>
         </div>
 
-        <div className="h-[280px]">
+        <div className="h-70">
           <ResponsiveContainer width="100%" height="100%">
             <BarChart data={topDestinations} layout="vertical">
               <CartesianGrid strokeDasharray="3 3" stroke="#27272a" />
